@@ -24,4 +24,5 @@ Each folder's `README.md` (or `VERSION.txt`) says where it is from, which versio
 | `volk` | Vulkan's loader | vulkan-sdk-1.4.363.0 |
 | `vulkan` | Vulkan's headers | vulkan-sdk-1.4.363.0 |
 
-Kept unmodified, so that a new version is a copy over the old one. Where it isn't, the folder's README says what was changed.
+Kept unmodified, so that a new version is a copy over the old one, but for cgltf, which reads its numbers the same way on a
+big-endian machine (the Xbox 360).
