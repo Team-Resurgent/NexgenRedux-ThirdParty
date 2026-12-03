@@ -8,6 +8,7 @@ Each folder's `README.md` (or `VERSION.txt`) says where it is from, which versio
 
 | Folder | What | Version |
 |---|---|---|
+| `android_native_app_glue` | Android's native activity, on a thread of its own | NDK r27c |
 | `angelscript` | The scripting language | 2.39.0 |
 | `brotli` | WOFF 2 fonts' decoder (the cook tool) | v1.1.0 |
 | `cgltf` | glTF models | |
